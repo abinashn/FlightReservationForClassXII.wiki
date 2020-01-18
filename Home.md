@@ -1,4 +1,4 @@
-Flight Reservation project For ClassXII wiki!
+Flight Reservation project For CBSE Class XII wiki!
 
 # OBJECTIVE
 
