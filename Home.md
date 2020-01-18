@@ -1,4 +1,4 @@
-Welcome to the FlightReservationForClassXII wiki!
+Flight Reservation project For ClassXII wiki!
 
 # OBJECTIVE
 
