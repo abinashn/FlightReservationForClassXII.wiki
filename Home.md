@@ -6,4 +6,4 @@ The objective of this project is to create an Online Flight Reservation System f
 
 The “Flight reservation system” project is an attempt to stimulate the basic concepts of airline reservation system. The system enables the customer search for airline flights for two travel cities on a specified date, choose a flight based on the details, reservation of flight and cancellation of reservation.
 
-> This project can be used by Class XII students as is or as a refernce project, and is developed in **C++**
+> This project is developed in **C++** and can be used by Class XII students as is or as a refernce project.
